@@ -26,6 +26,7 @@ Original writing and illustrations are copyright © 2026 Xujian Wang. All rights
 - [EP3, SPL, Sound power & intensity Three faces of the same source]
 - [EP4, Airborne and Structure-borne: Two Differnet Transmission Worlds](https://www.linkedin.com/pulse/making-sense-sound-acoustics-nvh-airborne-two-different-chris-wang-pesxc/?trackingId=fSRXxqx8pP9yL8N6WpSTgQ%3D%3D)
 - [EP4. Case Share: Decoding EV Powertrain Airborne and Structure-borne Contribution Based on TPA](https://www.linkedin.com/pulse/case-share-decoding-ev-powertrain-airborne-based-tpa-chris-wang-9os3c/?trackingId=B4e2ow8is8b%2BI65wzWgqPg%3D%3D)
+- [EP8, A Difference of Just 1 Decibel — What Do You Hear?](https://www.linkedin.com/pulse/ep8-difference-just-1-decibel-what-do-you-hear-chris-wang-wsqnf/)
 
 ### Phase 2 Signal Processing and Data Integrity
 
@@ -39,7 +40,7 @@ Original writing and illustrations are copyright © 2026 Xujian Wang. All rights
 
 ### Phase 7 Building and Room Acoustics
 - [EP5, Airborne vs.Structure-Borne: How Do We Quantify by STC and IIC](https://www.linkedin.com/pulse/making-sense-sound-acoustics-nvh-airborne-vs-how-do-we-chris-wang-78pfc/?trackingId=%2FLRPLNG6Qvp7JM7mJ%2Fa4IA%3D%3D)
-- [EP6.1, Lab vs. Field Measurements, Part 1: Why Airborne Sound Rating Change After Installation](https://www.linkedin.com/in/chris-w-7b297817b/recent-activity/all/)
+- [EP6.1, Lab vs. Field Measurements, Part 1: Why Airborne Sound Rating Change After Installation](https://www.linkedin.com/pulse/ep61-lab-vs-field-measurements-part-1-why-airborne-sound-chris-wang-tsi6c/)
 - [EP6.2, Lab vs. Field Measurements, Part2: Impact Sound—— The Installed Structure Matters Even More](https://www.linkedin.com/pulse/ep62-lab-vs-field-measurements-part-2-impact-soundthe-chris-wang-96rrc/?trackingId=Rh9jirHvC3rAVZCkn%2Fy6Jw%3D%3D)
 
 ### Phase 8 Environmental Acoustics & Soundscape
